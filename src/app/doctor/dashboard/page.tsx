@@ -300,6 +300,26 @@ export default function DoctorDashboard() {
                   <p className="text-sm text-slate-600 mt-1">{selectedPatient.notes}</p>
                 </div>
 
+                <div className="border-t border-slate-100 pt-4">
+                  <h4 className="font-semibold mb-2">Riwayat Kunjungan Sebelumnya</h4>
+                  <div className="space-y-2">
+                    <div className="bg-slate-50 p-3 rounded-lg border border-slate-100 text-sm">
+                      <div className="flex justify-between font-medium text-slate-800 mb-1">
+                        <span>12 Jan 2026 - Dr. Andi</span>
+                        <span className="text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full text-[10px] uppercase font-bold tracking-wider">Selesai</span>
+                      </div>
+                      <p className="text-slate-600">Konsultasi umum lanjutan, resep obat pereda nyeri dan istirahat.</p>
+                    </div>
+                    <div className="bg-slate-50 p-3 rounded-lg border border-slate-100 text-sm">
+                      <div className="flex justify-between font-medium text-slate-800 mb-1">
+                        <span>05 Nov 2025 - Dr. Sarah</span>
+                        <span className="text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full text-[10px] uppercase font-bold tracking-wider">Selesai</span>
+                      </div>
+                      <p className="text-slate-600">Check-up akibat tekanan darah tinggi ringan, penyesuaian dosis Amlodipine.</p>
+                    </div>
+                  </div>
+                </div>
+
                 <div className="border-t border-slate-100 pt-4 space-y-3">
                   <Label htmlFor="status" className="font-semibold">Update Status</Label>
                   <Select 

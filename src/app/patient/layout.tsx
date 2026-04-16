@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { UserPlus, Pill, ReceiptText } from "lucide-react";
+import { UserPlus, Pill, ReceiptText, Clock } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const tabs = [
   { name: "Pendaftaran & Booking", href: "/patient/register", icon: UserPlus },
   { name: "Apotek & Resep", href: "/patient/pharmacy", icon: Pill },
   { name: "Pembayaran & BPJS", href: "/patient/checkout", icon: ReceiptText },
+  { name: "Riwayat Medis", href: "/patient/history", icon: Clock },
 ];
 
 export default function PatientLayout({ children }: { children: React.ReactNode }) {
